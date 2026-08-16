@@ -1,0 +1,32 @@
+# Futures Market Pattern & Strategy Analysis
+# Python 3.11 or newer.
+#
+# Versions are lower-bounded rather than pinned exactly, so the project installs
+# cleanly on a current environment. The versions the published results were
+# generated with are recorded in results/final_results.md and printed by
+# run_all.py.
+
+# --- core analysis stack -------------------------------------------------
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11          # distributions, t-tests, Jarque-Bera, Q-Q plots
+statsmodels>=0.14    # OLS with Newey-West (HAC) standard errors
+
+# --- charting ------------------------------------------------------------
+matplotlib>=3.7
+
+# --- data acquisition ----------------------------------------------------
+# Only used on the first run; afterwards data/raw/*.csv is read from cache and
+# the pipeline reproduces with no network access.
+yfinance>=0.2.40
+
+# --- notebook execution --------------------------------------------------
+jupyter>=1.0
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.25
+
+# Deliberately NOT included: scikit-learn, tensorflow, torch, xgboost.
+# This is a statistical-research project, not a machine-learning one. Adding a
+# model with many free parameters to ~1,400 observations would make the
+# overfitting problem worse, not better.
