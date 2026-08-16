@@ -354,8 +354,6 @@ against the exact bytes that produced the published numbers.
 | `results/strategy_results.csv` | Every metric for every strategy across in-sample / out-of-sample / full periods |
 | `results/pattern_results.csv` | All 180 hypothesis tests with HAC and FDR-adjusted p-values |
 | `results/cross_market_results.csv` | Frozen rules applied to E-mini S&P 500 futures |
-| `results/resume_bullets.md` | Two bullets, plus a table sourcing every figure in them |
-| `results/interview_notes.md` | Prepared answers grounded in the computed output |
 | `results/charts/` | 20 charts |
 
 ---

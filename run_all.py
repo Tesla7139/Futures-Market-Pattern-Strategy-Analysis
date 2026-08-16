@@ -36,8 +36,6 @@ EXPECTED_OUTPUTS = [
     "results/strategy_results.csv",
     "results/cross_market_results.csv",
     "results/final_results.md",
-    "results/resume_bullets.md",
-    "results/interview_notes.md",
 ]
 
 
